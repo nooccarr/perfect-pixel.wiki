@@ -1,7 +1,7 @@
 Welcome to the perfect-pixel wiki!
 
 # Perfect Pixel Design Documents
-[Perfect Pixel Live](web.500px.com)
+[Perfect Pixel Live](https://web.500px.com/)
 
 * [MVP list](https://github.com/nooccarr/perfect-pixel/wiki/mvp-list)
 * [Schema](https://github.com/nooccarr/perfect-pixel/wiki/schema)
